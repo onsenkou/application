@@ -1,0 +1,84 @@
+
+.headline{
+    font-size:30px;font-weight:bold;
+    margin-bottom:15px;
+    text-align:center;
+}
+.question{
+    font-size:20px;
+    margin-top:40px;
+    margin-bottom:15px;
+    text-align:left;
+    display:block;
+    display:flex;
+    flex:none;
+}
+.question_block{
+    width:400px;
+}
+.answer{
+    margin:10px;
+    /*display:flex; */
+    justify-content:center;
+    /* align-items:center; */
+    /* text-align:center; */
+    display:block;
+}
+.answer_title{
+    margin-top:10px;
+    margin-bottom:10px;
+    /* width:700px; */
+    font-size:18px;
+    text-align:left;
+    display:block;
+    display:flex;
+    /* justify-content:center; */
+    flex:none;
+}
+.answer_content{
+    /*width:700px;*/
+    font-size:18px;
+    /* display:flex; */
+    text-align:left;
+    display:block;
+    display:flex;
+    /* justify-content:center; */
+    flex:none;
+}
+.answer_block{
+    width:450px;
+}
+
+@media (max-width:1250px){
+    
+    /* 螢幕寬度小於 1250px(平板), 套用這個區塊的CSS */
+    .question_block{
+        width:150px;
+    }
+    .answer_block{
+        width:200px;
+    }
+
+}
+
+@media (max-width:900px){
+    
+    /* 螢幕寬度小於 500px(手機), 套用這個區塊的CSS */
+    .headline{
+        font-size:20px; /* 手機最小寬360px */
+    }
+    .answer_title{
+        width:90%;
+    }
+    .answer_content{
+        width:90%;
+    }
+    .question_block{
+        display:none;
+    }
+    .answer_block{
+        display:none;
+    }
+
+
+}
